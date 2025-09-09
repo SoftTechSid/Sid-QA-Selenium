@@ -1,0 +1,37 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 103.761 s <<< FAILURE! - in TestSuite
+runScenario(com.slb.testrunner.SlbTestRunner)  Time elapsed: 32.162 s  <<< FAILURE!
+java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+
+runScenario(com.slb.testrunner.SlbTestRunner)  Time elapsed: 27.761 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc69dd96ad8de24a7bb4bf83e7ed314b, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.691912E0EDD10378CDB9DC787C36FDE1.d.54A17FBAFB9DA58139E00628A0926F02.e.74}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62680}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62680/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc69dd96ad8de24a7bb4bf83e7ed314b
+
+runScenario(com.slb.testrunner.SlbTestRunner)  Time elapsed: 5.08 s  <<< FAILURE!
+java.lang.NumberFormatException: Cannot parse null string
+
+runScenario(com.slb.testrunner.SlbTestRunner)  Time elapsed: 25.713 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [612d360c4df6b3307981108e01f84ea7, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.26CDFAA13A05453CEAAB58ACD7204D21.d.175995AABE63F5EFE477BBBF89B45C07.e.84}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62938}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62938/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 612d360c4df6b3307981108e01f84ea7
+
+runScenario(com.slb.testrunner.SlbTestRunner)  Time elapsed: 28.118 s  <<< FAILURE!
+java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+

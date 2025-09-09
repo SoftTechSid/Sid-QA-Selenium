@@ -1,0 +1,4 @@
+# Created at 2025-07-11T17:05:58.283
+Boot Manifest-JAR contains absolute paths in classpath 'D:\DES-QA\SLB-DES-QA-Practice25\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+

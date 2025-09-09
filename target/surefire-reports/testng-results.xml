@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="1" failed="5" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-07-11T17:07:17 IST" name="Suite" finished-at="2025-07-11T17:09:00 IST" duration-ms="102836">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-07-11T17:07:17 IST" name="Test" finished-at="2025-07-11T17:09:00 IST" duration-ms="102836">
+      <class name="com.slb.testrunner.SlbTestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:07:17 IST" name="setUpClass" finished-at="2025-07-11T17:07:18 IST" duration-ms="811" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@2a9bc08f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:07:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T17:07:59 IST" duration-ms="40485" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Methane Emmission"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["SLB Solution Tab"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:07:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T17:07:50 IST" duration-ms="32153" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Methane Emmission Under Products and Service"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Verify Methane Emmission MGMT"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+at org.testng.Assert.fail(Assert.java:110)
+at org.testng.Assert.failNotEquals(Assert.java:1413)
+at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+at org.testng.Assert.assertEquals(Assert.java:131)
+at org.testng.Assert.assertEquals(Assert.java:655)
+at org.testng.Assert.assertEquals(Assert.java:665)
+at com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_products_service_tab(SlbHomeStepDef.java:57)
+at ✽.user enter in Products&Service Tab(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/MethaneMGMT.feature:7)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:07:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T17:08:26 IST" duration-ms="36082" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validation of Contact Sales"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["SLB Solution Tab"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc69dd96ad8de24a7bb4bf83e7ed314b, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.691912E0EDD10378CDB9DC787C36FDE1.d.54A17FBAFB9DA58139E00628A0926F02.e.74}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62680}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62680/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc69dd96ad8de24a7bb4bf83e7ed314b]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc69dd96ad8de24a7bb4bf83e7ed314b, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.691912E0EDD10378CDB9DC787C36FDE1.d.54A17FBAFB9DA58139E00628A0926F02.e.74}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62680}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62680/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc69dd96ad8de24a7bb4bf83e7ed314b
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:476)
+at com.slb.utilities.CommonFunctions.javascriptClick(CommonFunctions.java:345)
+at com.slb.pagefactoryelements.SlbHomePage.clickonMethaneEmmissionTab(SlbHomePage.java:99)
+at com.slb.stepdefinition.SlbHomeStepDef.user_can_get_methane_emission_contact_page(SlbHomeStepDef.java:43)
+at ✽.user can get Methane Emission Contact page(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/SlbSolution.feature:15)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:07:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T17:08:32 IST" duration-ms="32840" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify Methane Emmission----Pass"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["SLB Solution Tab"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.NumberFormatException">
+            <message>
+              <![CDATA[Cannot parse null string]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NumberFormatException: Cannot parse null string
+at java.base/java.lang.Integer.parseInt(Integer.java:624)
+at java.base/java.lang.Integer.parseInt(Integer.java:778)
+at com.slb.utilities.CommonFunctions.getimplicitWait(CommonFunctions.java:113)
+at com.slb.utilities.CommonFunctions.waitVisibilityofElement(CommonFunctions.java:154)
+at com.slb.pagefactoryelements.SlbHomePage.clickonHomeBtn(SlbHomePage.java:102)
+at com.slb.stepdefinition.SlbHomeStepDef.user_redirected_to_the_home_page(SlbHomeStepDef.java:50)
+at ✽.user redirected to the Home Page(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/Test.feature:8)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NumberFormatException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:08:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T17:08:57 IST" duration-ms="30791" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Validation of Contact Sales----Pass"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["SLB Solution Tab"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [612d360c4df6b3307981108e01f84ea7, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.26CDFAA13A05453CEAAB58ACD7204D21.d.175995AABE63F5EFE477BBBF89B45C07.e.84}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62938}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62938/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 612d360c4df6b3307981108e01f84ea7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [612d360c4df6b3307981108e01f84ea7, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.26CDFAA13A05453CEAAB58ACD7204D21.d.175995AABE63F5EFE477BBBF89B45C07.e.84}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62938}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62938/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 612d360c4df6b3307981108e01f84ea7
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:476)
+at com.slb.utilities.CommonFunctions.javascriptClick(CommonFunctions.java:345)
+at com.slb.pagefactoryelements.SlbHomePage.clickonMethaneEmmissionTab(SlbHomePage.java:99)
+at com.slb.stepdefinition.SlbHomeStepDef.user_can_get_methane_emission_contact_page(SlbHomeStepDef.java:43)
+at ✽.user can get Methane Emission Contact page(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/Test.feature:14)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:08:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T17:09:00 IST" duration-ms="28117" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Methane Emmission Under Products and Service---Fail"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["SLB Solution Tab"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+at org.testng.Assert.fail(Assert.java:110)
+at org.testng.Assert.failNotEquals(Assert.java:1413)
+at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+at org.testng.Assert.assertEquals(Assert.java:131)
+at org.testng.Assert.assertEquals(Assert.java:655)
+at org.testng.Assert.assertEquals(Assert.java:665)
+at com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_products_service_tab(SlbHomeStepDef.java:57)
+at ✽.user enter in Products&Service Tab(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/Test.feature:26)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:09:00 IST" name="afterClass" finished-at="2025-07-11T17:09:00 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.slb.testrunner.SlbTestRunner@2362f559]" started-at="2025-07-11T17:09:00 IST" name="tearDownClass" finished-at="2025-07-11T17:09:00 IST" duration-ms="541" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.slb.testrunner.SlbTestRunner -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

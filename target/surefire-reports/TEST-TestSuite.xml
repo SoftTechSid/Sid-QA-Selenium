@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="103.761" tests="6" errors="0" skipped="0" failures="5">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\DES-QA\SLB-DES-QA-Practice25\target\test-classes;D:\DES-QA\SLB-DES-QA-Practice25\target\classes;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\testng\testng\7.7.0\testng-7.7.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\siddheshwar.girame\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\siddheshwar.girame\.m2\repository\info\cukes\gherkin\2.12.2\gherkin-2.12.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-java\4.28.1\selenium-java-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-api\4.28.1\selenium-api-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.28.1\selenium-chrome-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.28.1\selenium-chromium-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-json\4.28.1\selenium-json-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.28.1\selenium-manager-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.28.1\selenium-devtools-v130-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.28.1\selenium-devtools-v131-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v132\4.28.1\selenium-devtools-v132-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.28.1\selenium-devtools-v85-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.28.1\selenium-edge-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.28.1\selenium-firefox-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-http\4.28.1\selenium-http-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.28.1\selenium-ie-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.28.1\selenium-remote-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\guava\guava\33.4.0-jre\guava-33.4.0-jre.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-api\1.46.0\opentelemetry-api-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-context\1.46.0\opentelemetry-context-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.46.0\opentelemetry-exporter-logging-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.46.0\opentelemetry-sdk-common-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.46.0\opentelemetry-sdk-extension-autoconfigure-spi-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.46.0\opentelemetry-sdk-extension-autoconfigure-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.46.0-alpha\opentelemetry-api-incubator-1.46.0-alpha.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.46.0\opentelemetry-sdk-trace-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.46.0\opentelemetry-sdk-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.46.0\opentelemetry-sdk-metrics-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.46.0\opentelemetry-sdk-logs-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\net\bytebuddy\byte-buddy\1.15.11\byte-buddy-1.15.11.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-os\4.28.1\selenium-os-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.28.1\selenium-safari-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-support\4.28.1\selenium-support-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\siddheshwar.girame\.m2\repository\ch\qos\logback\logback-classic\1.5.16\logback-classic-1.5.16.jar;C:\Users\siddheshwar.girame\.m2\repository\ch\qos\logback\logback-core\1.5.16\logback-core-1.5.16.jar;C:\Users\siddheshwar.girame\.m2\repository\net\java\dev\jna\jna\5.10.0\jna-5.10.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\siddheshwar.girame\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\siddheshwar.girame\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\siddheshwar.girame\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\siddheshwar.girame\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\siddheshwar.girame\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\siddheshwar.girame\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\siddheshwar.girame\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\siddheshwar.girame\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\siddheshwar.girame\.m2\repository\commons-io\commons-io\2.18.0\commons-io-2.18.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\siddheshwar.girame\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-excelant\5.2.3\poi-excelant-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\ant\ant\1.10.12\ant-1.10.12.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\ant\ant-launcher\1.10.12\ant-launcher-1.10.12.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\siddheshwar.girame\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\siddheshwar.girame\.m2\repository\org\json\json\20250107\json-20250107.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-examples\5.4.0\poi-examples-5.4.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-scratchpad\5.2.3\poi-scratchpad-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\jsoup\jsoup\1.18.3\jsoup-1.18.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Users\siddheshwar.girame\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\siddheshwar.girame\AppData\Local\Temp\surefire17741937776525186524\surefirebooter2066417953498806582.jar C:\Users\siddheshwar.girame\AppData\Local\Temp\surefire17741937776525186524 2025-07-11T17-07-16_271-jvmRun1 surefire4727532645215908255tmp surefire_013663775371170494682tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\DES-QA\SLB-DES-QA-Practice25\target\test-classes;D:\DES-QA\SLB-DES-QA-Practice25\target\classes;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-testng\7.20.1\cucumber-testng-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\testng\testng\7.7.0\testng-7.7.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\siddheshwar.girame\.m2\repository\org\webjars\jquery\3.6.1\jquery-3.6.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\siddheshwar.girame\.m2\repository\info\cukes\gherkin\2.12.2\gherkin-2.12.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-java\4.28.1\selenium-java-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-api\4.28.1\selenium-api-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.28.1\selenium-chrome-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.28.1\selenium-chromium-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-json\4.28.1\selenium-json-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.28.1\selenium-manager-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.28.1\selenium-devtools-v130-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.28.1\selenium-devtools-v131-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v132\4.28.1\selenium-devtools-v132-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.28.1\selenium-devtools-v85-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.28.1\selenium-edge-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.28.1\selenium-firefox-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-http\4.28.1\selenium-http-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.28.1\selenium-ie-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.28.1\selenium-remote-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\guava\guava\33.4.0-jre\guava-33.4.0-jre.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.28.0-alpha\opentelemetry-semconv-1.28.0-alpha.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-api\1.46.0\opentelemetry-api-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-context\1.46.0\opentelemetry-context-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.46.0\opentelemetry-exporter-logging-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.46.0\opentelemetry-sdk-common-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.46.0\opentelemetry-sdk-extension-autoconfigure-spi-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.46.0\opentelemetry-sdk-extension-autoconfigure-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.46.0-alpha\opentelemetry-api-incubator-1.46.0-alpha.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.46.0\opentelemetry-sdk-trace-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.46.0\opentelemetry-sdk-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.46.0\opentelemetry-sdk-metrics-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.46.0\opentelemetry-sdk-logs-1.46.0.jar;C:\Users\siddheshwar.girame\.m2\repository\net\bytebuddy\byte-buddy\1.15.11\byte-buddy-1.15.11.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-os\4.28.1\selenium-os-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.28.1\selenium-safari-driver-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\seleniumhq\selenium\selenium-support\4.28.1\selenium-support-4.28.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\siddheshwar.girame\.m2\repository\ch\qos\logback\logback-classic\1.5.16\logback-classic-1.5.16.jar;C:\Users\siddheshwar.girame\.m2\repository\ch\qos\logback\logback-core\1.5.16\logback-core-1.5.16.jar;C:\Users\siddheshwar.girame\.m2\repository\net\java\dev\jna\jna\5.10.0\jna-5.10.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\extentreports-cucumber7-adapter\1.14.0\extentreports-cucumber7-adapter-1.14.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\extent-pdf-report\2.12.0\extent-pdf-report-2.12.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\cucumber-pdf-report\2.14.0\cucumber-pdf-report-2.14.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\pdfbox\pdfbox\2.0.26\pdfbox-2.0.26.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\pdfbox\fontbox\2.0.26\fontbox-2.0.26.jar;C:\Users\siddheshwar.girame\.m2\repository\org\knowm\xchart\xchart\3.8.0\xchart-3.8.0.jar;C:\Users\siddheshwar.girame\.m2\repository\de\erichseifert\vectorgraphics2d\VectorGraphics2D\0.13\VectorGraphics2D-0.13.jar;C:\Users\siddheshwar.girame\.m2\repository\de\rototor\pdfbox\graphics2d\0.30\graphics2d-0.30.jar;C:\Users\siddheshwar.girame\.m2\repository\com\madgag\animated-gif-lib\1.4\animated-gif-lib-1.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\yaml\snakeyaml\2.0\snakeyaml-2.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\table-layout\1.5.1\table-layout-1.5.1.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\rest-assured-cucumber-pdf-report\1.5.0\rest-assured-cucumber-pdf-report-1.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\aventstack\klov-reporter\5.1.0\klov-reporter-5.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\mongodb\mongodb-driver\3.6.4\mongodb-driver-3.6.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\mongodb\mongodb-driver-core\3.6.4\mongodb-driver-core-3.6.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\mongodb\bson\3.6.4\bson-3.6.4.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\htmlextentreporter\1.1.0\htmlextentreporter-1.1.0.jar;C:\Users\siddheshwar.girame\.m2\repository\tech\grasshopper\extent-excel-report\1.4.0\extent-excel-report-1.4.0.jar;C:\Users\siddheshwar.girame\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\siddheshwar.girame\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\siddheshwar.girame\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\siddheshwar.girame\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\siddheshwar.girame\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\siddheshwar.girame\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\siddheshwar.girame\.m2\repository\commons-io\commons-io\2.18.0\commons-io-2.18.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi\5.2.3\poi-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\commons-codec\commons-codec\1.15\commons-codec-1.15.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-collections4\4.4\commons-collections4-4.4.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\siddheshwar.girame\.m2\repository\com\zaxxer\SparseBitSet\1.2\SparseBitSet-1.2.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\logging\log4j\log4j-api\2.18.0\log4j-api-2.18.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-excelant\5.2.3\poi-excelant-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\ant\ant\1.10.12\ant-1.10.12.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\ant\ant-launcher\1.10.12\ant-launcher-1.10.12.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-ooxml\5.2.3\poi-ooxml-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-ooxml-lite\5.2.3\poi-ooxml-lite-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\xmlbeans\xmlbeans\5.1.1\xmlbeans-5.1.1.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\commons\commons-compress\1.21\commons-compress-1.21.jar;C:\Users\siddheshwar.girame\.m2\repository\com\github\virtuald\curvesapi\1.07\curvesapi-1.07.jar;C:\Users\siddheshwar.girame\.m2\repository\org\json\json\20250107\json-20250107.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-examples\5.4.0\poi-examples-5.4.0.jar;C:\Users\siddheshwar.girame\.m2\repository\org\apache\poi\poi-scratchpad\5.2.3\poi-scratchpad-5.2.3.jar;C:\Users\siddheshwar.girame\.m2\repository\org\jsoup\jsoup\1.18.3\jsoup-1.18.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\siddheshwar.girame"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Users\siddheshwar.girame\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916\jre"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\DES-QA\SLB-DES-QA-Practice25"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\siddheshwar.girame\AppData\Local\Temp\surefire17741937776525186524\surefirebooter2066417953498806582.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.7+6-LTS"/>
+    <property name="user.name" value="siddheshwar.girame"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.7+6"/>
+    <property name="localRepository" value="C:\Users\siddheshwar.girame\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\SIDDHE~1.GIR\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.7"/>
+    <property name="user.dir" value="D:\DES-QA\SLB-DES-QA-Practice25"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Users\siddheshwar.girame\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/siddheshwar.girame/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916/jre/bin/server;C:/Users/siddheshwar.girame/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.7.v20250502-0916/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\apache-maven-3.9.3-bin\apache-maven-3.9.3\bin;C:\strawberry\c\bin;C:\strawberry\perl\bin;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\TortoiseGit\bin;C:\Users\siddheshwar.girame\AppData\Local\Android\Sdk\platform-tools;C:\Users\siddheshwar.girame\AppData\Local\Android\Sdk\platforms;C:\Users\siddheshwar.girame\AppData\Local\Android\Sdk\build-tools;C:\Program Files\Java\jdk-21;C:\Users\siddheshwar.girame\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\siddheshwar.girame\AppData\Local\Programs\Python\Python311\;C:\Users\siddheshwar.girame\AppData\Local\Microsoft\WindowsApps;C:\Users\siddheshwar.girame\AppData\Roaming\npm;C:\Users\siddheshwar.girame\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\siddheshwar.girame\AppData\Local\JetBrains\IntelliJ IDEA 2023.3.1\bin;;C:\Users\siddheshwar.girame\AppData\Local\GitHubDesktop\bin;C:\Users\siddheshwar.girame\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.7+6-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario" classname="com.slb.testrunner.SlbTestRunner" time="32.162">
+    <failure message="expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]" type="java.lang.AssertionError">java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+</failure>
+    <system-out><![CDATA[17:07:17.536 [main] DEBUG org.testng.TestNG -- suiteXmlPath: "D:\DES-QA\SLB-DES-QA-Practice25\testng.xml"
+
+@Smoke @5611868
+Scenario: Verify Methane Emmission      # src/test/resources/appFeature/SlbSolution.feature:5
+
+@regression @5611871
+Scenario: Methane Emmission Under Products and Service # src/test/resources/appFeature/MethaneMGMT.feature:5
+17:07:36.160 [TestNG-PoolService-0] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Home Page-------------====}
+  Given User is on Home page                           # com.slb.stepdefinition.SlbHomeStepDef.user_is_on_home_page()
+  And user enter in Products&Service Tab               # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_products_service_tab()
+      java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:655)
+	at org.testng.Assert.assertEquals(Assert.java:665)
+	at com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_products_service_tab(SlbHomeStepDef.java:57)
+	at ✽.user enter in Products&Service Tab(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/MethaneMGMT.feature:7)
+
+
+    Embedding Screenshot [image/png 263266 bytes]
+
+  And user get Decarbonizing Industry page             # com.slb.stepdefinition.SlbHomeStepDef.user_get_decarbonizing_industry_page()
+  Then user get Methane Emissions Management Pages     # com.slb.stepdefinition.SlbHomeStepDef.user_get_methane_emissions_management_pages()
+17:07:42.169 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Home Page-------------====}
+  Given User is on Home page            # com.slb.stepdefinition.SlbHomeStepDef.user_is_on_home_page()
+17:07:45.566 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Test Suite IDs: [5611788, 5620049]
+17:07:45.919 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====----------User Enter SLB Solution button----------====}
+  When user enter in solution button    # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_solution_button()
+17:07:47.046 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Solution Tab------------====}
+  Then user can click on Solution Tab   # com.slb.stepdefinition.SlbHomeStepDef.user_can_click_on_solution_tab()
+17:07:48.066 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- testpoint : [3064156] &  test suite 5611788
+
+    Current Page URL is https://www.slb.com/
+
+17:07:49.109 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Test Cases Completed
+17:07:49.110 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Execution time: 10.673 seconds
+]]></system-out>
+    <system-err><![CDATA[Jul 11, 2025 5:07:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Jul 11, 2025 5:07:23 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Jul 11, 2025 5:07:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 138.0.7204.101. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Jul 11, 2025 5:07:23 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 138.0.7204.101. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario" classname="com.slb.testrunner.SlbTestRunner" time="8.321"/>
+  <testcase name="runScenario" classname="com.slb.testrunner.SlbTestRunner" time="27.761">
+    <failure message="no such element: element not found&#10;  (Session info: chrome=138.0.7204.101)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: &apos;4.28.1&apos;, revision: &apos;73f5ad48a2&apos;&#10;System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [dc69dd96ad8de24a7bb4bf83e7ed314b, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.691912E0EDD10378CDB9DC787C36FDE1.d.54A17FBAFB9DA58139E00628A0926F02.e.74}]}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62680}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62680/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: dc69dd96ad8de24a7bb4bf83e7ed314b" type="org.openqa.selenium.NoSuchElementException">org.openqa.selenium.NoSuchElementException: 
+no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc69dd96ad8de24a7bb4bf83e7ed314b, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.691912E0EDD10378CDB9DC787C36FDE1.d.54A17FBAFB9DA58139E00628A0926F02.e.74}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62680}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62680/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc69dd96ad8de24a7bb4bf83e7ed314b
+</failure>
+    <system-out><![CDATA[
+@Smoke @5611868
+Scenario: Verify Methane Emmission----Pass # src/test/resources/appFeature/Test.feature:4
+17:08:09.884 [TestNG-PoolService-0] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Home Page-------------====}
+  Given User is on Home page                             # com.slb.stepdefinition.SlbHomeStepDef.user_is_on_home_page()
+17:08:10.444 [TestNG-PoolService-0] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====----------User Enter SLB Solution button----------====}
+  When user enter in solution button                     # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_solution_button()
+  Then user can get Methane Emission Contact page        # com.slb.stepdefinition.SlbHomeStepDef.user_can_get_methane_emission_contact_page()
+      org.openqa.selenium.NoSuchElementException: no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [dc69dd96ad8de24a7bb4bf83e7ed314b, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.691912E0EDD10378CDB9DC787C36FDE1.d.54A17FBAFB9DA58139E00628A0926F02.e.74}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62680}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62680/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc69dd96ad8de24a7bb4bf83e7ed314b
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:476)
+	at com.slb.utilities.CommonFunctions.javascriptClick(CommonFunctions.java:345)
+	at com.slb.pagefactoryelements.SlbHomePage.clickonMethaneEmmissionTab(SlbHomePage.java:99)
+	at com.slb.stepdefinition.SlbHomeStepDef.user_can_get_methane_emission_contact_page(SlbHomeStepDef.java:43)
+	at ✽.user can get Methane Emission Contact page(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/SlbSolution.feature:15)
+
+
+    Embedding Screenshot [image/png 146478 bytes]
+
+  And user enter in connect with us page                 # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_connect_with_us_page()
+  Then enter "John" and "Jackob" and "John123@gmail.com" # com.slb.stepdefinition.SlbHomeStepDef.enter_and(java.lang.String,java.lang.String,java.lang.String)
+17:08:19.172 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Home Page-------------====}
+  Given User is on Home page               # com.slb.stepdefinition.SlbHomeStepDef.user_is_on_home_page()
+17:08:19.623 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Test Suite IDs: [5611788, 5620049, 5611788, 5620049, 5611788, 5620049]
+17:08:19.916 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====----------User Enter SLB Solution button----------====}
+  When user enter in solution button       # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_solution_button()
+17:08:21.284 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Solution Tab------------====}
+  Then user can click on Solution Tab      # com.slb.stepdefinition.SlbHomeStepDef.user_can_click_on_solution_tab()
+  Then user redirected to the Home Page    # com.slb.stepdefinition.SlbHomeStepDef.user_redirected_to_the_home_page()
+      java.lang.NumberFormatException: Cannot parse null string
+	at java.base/java.lang.Integer.parseInt(Integer.java:624)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.slb.utilities.CommonFunctions.getimplicitWait(CommonFunctions.java:113)
+	at com.slb.utilities.CommonFunctions.waitVisibilityofElement(CommonFunctions.java:154)
+	at com.slb.pagefactoryelements.SlbHomePage.clickonHomeBtn(SlbHomePage.java:102)
+	at com.slb.stepdefinition.SlbHomeStepDef.user_redirected_to_the_home_page(SlbHomeStepDef.java:50)
+	at ✽.user redirected to the Home Page(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/Test.feature:8)
+
+17:08:23.055 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- testpoint : [3071150] &  test suite 5611788
+
+    Current Page URL is https://www.slb.com/
+
+17:08:24.122 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Test Cases Completed
+17:08:24.123 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Execution time: 5.145 seconds
+]]></system-out>
+    <system-err><![CDATA[Jul 11, 2025 5:08:02 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Jul 11, 2025 5:08:02 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 138.0.7204.101. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario" classname="com.slb.testrunner.SlbTestRunner" time="5.08">
+    <failure message="Cannot parse null string" type="java.lang.NumberFormatException">java.lang.NumberFormatException: Cannot parse null string
+</failure>
+    <system-out><![CDATA[
+@5620056
+Scenario Outline: Validation of Contact Sales----Pass    # src/test/resources/appFeature/Test.feature:20
+
+    Embedding Screenshot [image/png 1746070 bytes]
+
+17:08:28.993 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- Test Suite IDs: [5611788, 5620049, 5611788, 5620049, 5611788, 5620049, 5611788, 5620049]
+17:08:30.355 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- testpoint : [3064155] &  test suite 5611788
+
+    Current Page URL is https://www.slb.com/solutions
+
+17:08:31.295 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- Test Cases Completed
+17:08:31.295 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- Execution time: 2.786 seconds
+]]></system-out>
+    <system-err><![CDATA[Jul 11, 2025 5:08:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Jul 11, 2025 5:08:30 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 138.0.7204.101. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario" classname="com.slb.testrunner.SlbTestRunner" time="25.713">
+    <failure message="no such element: element not found&#10;  (Session info: chrome=138.0.7204.101)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception&#10;Build info: version: &apos;4.28.1&apos;, revision: &apos;73f5ad48a2&apos;&#10;System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [612d360c4df6b3307981108e01f84ea7, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.26CDFAA13A05453CEAAB58ACD7204D21.d.175995AABE63F5EFE477BBBF89B45C07.e.84}]}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62938}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62938/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 612d360c4df6b3307981108e01f84ea7" type="org.openqa.selenium.NoSuchElementException">org.openqa.selenium.NoSuchElementException: 
+no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [612d360c4df6b3307981108e01f84ea7, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.26CDFAA13A05453CEAAB58ACD7204D21.d.175995AABE63F5EFE477BBBF89B45C07.e.84}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62938}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62938/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 612d360c4df6b3307981108e01f84ea7
+</failure>
+    <system-out><![CDATA[
+@regression @5611871
+Scenario: Methane Emmission Under Products and Service---Fail # src/test/resources/appFeature/Test.feature:24
+17:08:47.909 [TestNG-PoolService-0] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Home Page-------------====}
+  Given User is on Home page                             # com.slb.stepdefinition.SlbHomeStepDef.user_is_on_home_page()
+17:08:48.503 [TestNG-PoolService-0] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====----------User Enter SLB Solution button----------====}
+  When user enter in solution button                     # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_solution_button()
+  Then user can get Methane Emission Contact page        # com.slb.stepdefinition.SlbHomeStepDef.user_can_get_methane_emission_contact_page()
+      org.openqa.selenium.NoSuchElementException: no such element: element not found
+  (Session info: chrome=138.0.7204.101)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [612d360c4df6b3307981108e01f84ea7, executeScript {script=arguments[0].click();, args=[{element-6066-11e4-a52e-4f735466cecf=f.26CDFAA13A05453CEAAB58ACD7204D21.d.175995AABE63F5EFE477BBBF89B45C07.e.84}]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.101, chrome: {chromedriverVersion: 138.0.7204.94 (545025748884..., userDataDir: C:\Users\SIDDHE~1.GIR\AppDa...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62938}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62938/devtoo..., se:cdpVersion: 138.0.7204.101, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 612d360c4df6b3307981108e01f84ea7
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebDriver.executeScript(RemoteWebDriver.java:476)
+	at com.slb.utilities.CommonFunctions.javascriptClick(CommonFunctions.java:345)
+	at com.slb.pagefactoryelements.SlbHomePage.clickonMethaneEmmissionTab(SlbHomePage.java:99)
+	at com.slb.stepdefinition.SlbHomeStepDef.user_can_get_methane_emission_contact_page(SlbHomeStepDef.java:43)
+	at ✽.user can get Methane Emission Contact page(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/Test.feature:14)
+
+
+    Embedding Screenshot [image/png 148420 bytes]
+
+  And user enter in connect with us page                 # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_connect_with_us_page()
+  Then enter "John" and "Jackob" and "John123@gmail.com" # com.slb.stepdefinition.SlbHomeStepDef.enter_and(java.lang.String,java.lang.String,java.lang.String)
+17:08:51.462 [TestNG-PoolService-1] INFO com.slb.stepdefinition.SlbHomeStepDef -- {====-----------------User is at SLB Home Page-------------====}
+  Given User is on Home page                                  # com.slb.stepdefinition.SlbHomeStepDef.user_is_on_home_page()
+17:08:51.893 [TestNG-PoolService-0] INFO com.slb.teardown.TeardownSetup -- Test Suite IDs: [5611788, 5620049, 5611788, 5620049, 5611788, 5620049, 5611788, 5620049, 5611788, 5620049]
+  And user enter in Products&Service Tab                      # com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_products_service_tab()
+      java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+	at org.testng.Assert.fail(Assert.java:110)
+	at org.testng.Assert.failNotEquals(Assert.java:1413)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:149)
+	at org.testng.Assert.assertEquals(Assert.java:131)
+	at org.testng.Assert.assertEquals(Assert.java:655)
+	at org.testng.Assert.assertEquals(Assert.java:665)
+	at com.slb.stepdefinition.SlbHomeStepDef.user_enter_in_products_service_tab(SlbHomeStepDef.java:57)
+	at ✽.user enter in Products&Service Tab(file:///D:/DES-QA/SLB-DES-QA-Practice25/src/test/resources/appFeature/Test.feature:26)
+
+
+    Embedding Screenshot [image/png 277143 bytes]
+
+  And user get Decarbonizing Industry page                    # com.slb.stepdefinition.SlbHomeStepDef.user_get_decarbonizing_industry_page()
+  Then user get Methane Emissions Management Pages            # com.slb.stepdefinition.SlbHomeStepDef.user_get_methane_emissions_management_pages()
+17:08:55.893 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- Test Suite IDs: [5611788, 5620049, 5611788, 5620049, 5611788, 5620049, 5611788, 5620049, 5611788, 5620049, 5611788, 5620049]
+17:08:57.524 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- testpoint : [3064156] &  test suite 5611788
+      java.util.ConcurrentModificationException
+	at java.base/java.util.ArrayList$Itr.checkForComodification(ArrayList.java:1095)
+	at java.base/java.util.ArrayList$Itr.next(ArrayList.java:1049)
+	at com.slb.teardown.TeardownSetup.afterScenario(TeardownSetup.java:96)
+
+]]></system-out>
+    <system-err><![CDATA[Jul 11, 2025 5:08:36 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 138
+Jul 11, 2025 5:08:36 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 138.0.7204.101. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.28.1` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario" classname="com.slb.testrunner.SlbTestRunner" time="28.118">
+    <failure message="expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]" type="java.lang.AssertionError">java.lang.AssertionError: expected [https://www.slb.com/products-and-services] but found [https://www.slb.com/]
+</failure>
+    <system-out><![CDATA[
+    Current Page URL is https://www.slb.com/
+
+17:08:58.603 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- Test Cases Completed
+17:08:58.603 [TestNG-PoolService-1] INFO com.slb.teardown.TeardownSetup -- Execution time: 3.293 seconds
+]]></system-out>
+  </testcase>
+</testsuite>

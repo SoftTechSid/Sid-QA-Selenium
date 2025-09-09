@@ -1,0 +1,9 @@
+com\slb\adocall\AdoTestCaseUpdate.class
+com\slb\adocall\Result.class
+com\slb\utilities\CommonFunctions.class
+com\slb\utilities\DriverSetup.class
+com\slb\adocall\GetTestSuiteIDsFromTestPlan.class
+com\slb\adocall\GetTestPointIdFromTestCase.class
+com\slb\adocall\Pojo.class
+com\slb\teardown\TeardownSetup.class
+com\slb\adocall\ReadFeatureFileTags.class
